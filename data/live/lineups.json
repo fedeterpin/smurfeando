@@ -600,10 +600,30 @@
   "tournament": "2026 Demacia Cup Global Invitational"
  },
  {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/05/SHFT_Rooster_2026_Split_3.png",
+  "player": "Rooster",
+  "player_id": "Rooster",
+  "role": "Top",
+  "slug": "rooster",
+  "source": "roster",
+  "team": "G2 Esports",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/06/VIT_Lyncas_2026_Split_3.png",
+  "player": "Lyncas",
+  "player_id": "Lyncas",
+  "role": "Jungle",
+  "slug": "lyncas",
+  "source": "roster",
+  "team": "G2 Esports",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6a/G2_Caps_2026_Split_1.png",
   "player": "Caps",
   "player_id": "Caps",
-  "role": "Top",
+  "role": "Mid",
   "slug": "caps",
   "source": "roster",
   "team": "G2 Esports",
@@ -613,8 +633,18 @@
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d9/G2_Hans_Sama_2026_Split_1.png",
   "player": "Hans Sama",
   "player_id": "Hans Sama",
-  "role": "Jungle",
+  "role": "Bot",
   "slug": "hans-sama",
+  "source": "roster",
+  "team": "G2 Esports",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2c/SK_Mikyx_2026_Split_3.png",
+  "player": "Mikyx",
+  "player_id": "Mikyx",
+  "role": "Support",
+  "slug": "mikyx",
   "source": "roster",
   "team": "G2 Esports",
   "tournament": "2026 Red Bull League of Its Own"
