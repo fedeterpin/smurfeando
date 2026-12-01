@@ -1,603 +1,53 @@
 [
  {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/83/BFX_Clear_2026_Split_1.png",
-  "player": "Clear (Song Hyeon-min)",
-  "player_id": "Clear",
+  "image": null,
+  "player": "Hiro (Alexandre El Hodebey)",
+  "player_id": "Hiro (Alexandre El Hodebey)",
   "role": "Top",
-  "slug": "clear",
+  "slug": null,
   "source": "roster",
-  "team": "BNK FEARX",
-  "tournament": "2026 Demacia Cup Global Invitational"
+  "team": "France (National Team)",
+  "tournament": "2026 Red Bull League of Its Own"
  },
  {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9f/BFX_Raptor_2026_Split_1.png",
-  "player": "Raptor (Jeon Eo-jin)",
-  "player_id": "Raptor",
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/00/G2_SkewMond_2026_Split_1.png",
+  "player": "SkewMond",
+  "player_id": "SkewMond",
   "role": "Jungle",
-  "slug": "raptor",
+  "slug": "skewmond",
   "source": "roster",
-  "team": "BNK FEARX",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3f/BFX_VicLa_2026_Split_1.png",
-  "player": "VicLa",
-  "player_id": "VicLa",
-  "role": "Mid",
-  "slug": "vicla",
-  "source": "roster",
-  "team": "BNK FEARX",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4c/BFX_Taeyoon_2026_Split_2.png",
-  "player": "Taeyoon (Kim Tae-yoon)",
-  "player_id": "Taeyoon",
-  "role": "Bot",
-  "slug": "taeyoon",
-  "source": "roster",
-  "team": "BNK FEARX",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/BFX_Kellin_2026_Split_1.png",
-  "player": "Kellin",
-  "player_id": "Kellin",
-  "role": "Support",
-  "slug": "kellin",
-  "source": "roster",
-  "team": "BNK FEARX",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f9/FLY_Gakgos_2026_Split_1.png",
-  "player": "Gakgos",
-  "player_id": "Gakgos",
-  "role": "Top",
-  "slug": "gakgos",
-  "source": "roster",
-  "team": "FlyQuest",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a4/FLY_Gryffinn_2026_Split_1.png",
-  "player": "Gryffinn",
-  "player_id": "Gryffinn",
-  "role": "Jungle",
-  "slug": "gryffinn",
-  "source": "roster",
-  "team": "FlyQuest",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bb/FLY_Quad_2026_Split_1.png",
-  "player": "Quad",
-  "player_id": "Quad",
-  "role": "Mid",
-  "slug": "quad",
-  "source": "roster",
-  "team": "FlyQuest",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/FLY_Massu_2026_Split_1.png",
-  "player": "Massu",
-  "player_id": "Massu",
-  "role": "Bot",
-  "slug": "massu",
-  "source": "roster",
-  "team": "FlyQuest",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9e/FLY_Cryogen_2026_Split_1.png",
-  "player": "Cryogen",
-  "player_id": "Cryogen",
-  "role": "Support",
-  "slug": "cryogen",
-  "source": "roster",
-  "team": "FlyQuest",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4d/GAM_Kiaya_2026_Split_1.png",
-  "player": "Kiaya",
-  "player_id": "Kiaya",
-  "role": "Top",
-  "slug": "kiaya",
-  "source": "roster",
-  "team": "GAM Esports",
-  "tournament": "2026 Demacia Cup Global Invitational"
+  "team": "France (National Team)",
+  "tournament": "2026 Red Bull League of Its Own"
  },
  {
   "image": null,
-  "player": "Tiphat",
-  "player_id": "tiphat",
-  "role": "Jungle",
-  "slug": "tiphat",
-  "source": "roster",
-  "team": "GAM Esports",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bd/Gloryy_at_LCP_Split_3_2026.png",
-  "player": "Gloryy",
-  "player_id": "Gloryy",
+  "player": "Nuc",
+  "player_id": "nuc",
   "role": "Mid",
-  "slug": "gloryy",
+  "slug": "nuc",
   "source": "roster",
-  "team": "GAM Esports",
-  "tournament": "2026 Demacia Cup Global Invitational"
+  "team": "France (National Team)",
+  "tournament": "2026 Red Bull League of Its Own"
  },
  {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/62/Artemis_at_LCP_Split_3_2026.png",
-  "player": "Artemis (Trần Quốc Hưng)",
-  "player_id": "Artemis",
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9d/KC_Caliste_2026_Split_2.png",
+  "player": "Caliste",
+  "player_id": "Caliste",
   "role": "Bot",
-  "slug": "artemis",
+  "slug": "caliste",
   "source": "roster",
-  "team": "GAM Esports",
-  "tournament": "2026 Demacia Cup Global Invitational"
+  "team": "France (National Team)",
+  "tournament": "2026 Red Bull League of Its Own"
  },
  {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/09/Taki_at_LCP_Split_3_2026.png",
-  "player": "Taki (Đinh Anh Tài)",
-  "player_id": "Taki",
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2d/MKF_Myrtus_2026_Split_2.webp",
+  "player": "Myrtus",
+  "player_id": "Myrtus",
   "role": "Support",
-  "slug": "taki",
+  "slug": "myrtus",
   "source": "roster",
-  "team": "GAM Esports",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f5/BRO_Casting_2026_Split_1.png",
-  "player": "Casting",
-  "player_id": "Casting",
-  "role": "Top",
-  "slug": "casting",
-  "source": "roster",
-  "team": "HANJIN BRION",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d6/BRO_GIDEON_2026_Split_1.png",
-  "player": "GIDEON",
-  "player_id": "GIDEON",
-  "role": "Jungle",
-  "slug": "gideon",
-  "source": "roster",
-  "team": "HANJIN BRION",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/69/BRO_Roamer_2026_Split_1.png",
-  "player": "Roamer",
-  "player_id": "Roamer",
-  "role": "Mid",
-  "slug": "roamer",
-  "source": "roster",
-  "team": "HANJIN BRION",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/BRO_Teddy_2026_Split_1.png",
-  "player": "Teddy",
-  "player_id": "Teddy",
-  "role": "Bot",
-  "slug": "teddy",
-  "source": "roster",
-  "team": "HANJIN BRION",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d8/BRO_Namgung_2026_Split_1.png",
-  "player": "Namgung",
-  "player_id": "Namgung",
-  "role": "Support",
-  "slug": "namgung",
-  "source": "roster",
-  "team": "HANJIN BRION",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4b/JDG_Xiaoxu_2026_Split_1.png",
-  "player": "Xiaoxu",
-  "player_id": "Xiaoxu",
-  "role": "Top",
-  "slug": "xiaoxu",
-  "source": "roster",
-  "team": "JD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": null,
-  "player": "Xiaofang",
-  "player_id": "xiaofang",
-  "role": "Jungle",
-  "slug": "xiaofang",
-  "source": "roster",
-  "team": "JD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/16/EDG_Angel_2026_Split_1.png",
-  "player": "Angel (Xiang Tao)",
-  "player_id": "Angel",
-  "role": "Mid",
-  "slug": "angel",
-  "source": "roster",
-  "team": "JD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/16/JDG_GALA_2026_Split_1.png",
-  "player": "GALA",
-  "player_id": "GALA",
-  "role": "Bot",
-  "slug": "gala",
-  "source": "roster",
-  "team": "JD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d0/JDG_Vampire_2026_Split_1.png",
-  "player": "Vampire",
-  "player_id": "Vampire",
-  "role": "Support",
-  "slug": "vampire",
-  "source": "roster",
-  "team": "JD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/93/KT_PerfecT_2026_Split_1.png",
-  "player": "PerfecT (Lee Seung-min)",
-  "player_id": "PerfecT",
-  "role": "Top",
-  "slug": "perfect",
-  "source": "roster",
-  "team": "KT Rolster",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/15/KT_Cuzz_2026_Split_1.png",
-  "player": "Cuzz",
-  "player_id": "Cuzz",
-  "role": "Jungle",
-  "slug": "cuzz",
-  "source": "roster",
-  "team": "KT Rolster",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d8/KT_Bdd_2026_Split_1.png",
-  "player": "Bdd",
-  "player_id": "Bdd",
-  "role": "Mid",
-  "slug": "bdd",
-  "source": "roster",
-  "team": "KT Rolster",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3e/DRX_Jiwoo_2026_Split_2.png",
-  "player": "Jiwoo",
-  "player_id": "Jiwoo",
-  "role": "Bot",
-  "slug": "jiwoo",
-  "source": "roster",
-  "team": "KT Rolster",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/89/KT.C_Effort_2026_Split_1.png",
-  "player": "Effort",
-  "player_id": "Effort",
-  "role": "Support",
-  "slug": "effort",
-  "source": "roster",
-  "team": "KT Rolster",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/48/LGD_Burdol_2026_Split_2.png",
-  "player": "Burdol",
-  "player_id": "Burdol",
-  "role": "Top",
-  "slug": "burdol",
-  "source": "roster",
-  "team": "LGD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/16/LGD_Heng_2026_Split_1.png",
-  "player": "Heng",
-  "player_id": "Heng",
-  "role": "Jungle",
-  "slug": "heng",
-  "source": "roster",
-  "team": "LGD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/92/LGD_Tangyuan_2026_Split_1.png",
-  "player": "Tangyuan",
-  "player_id": "Tangyuan",
-  "role": "Mid",
-  "slug": "tangyuan",
-  "source": "roster",
-  "team": "LGD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a5/LGD_Shaoye_2026_Split_1.png",
-  "player": "Shaoye",
-  "player_id": "Shaoye",
-  "role": "Bot",
-  "slug": "shaoye",
-  "source": "roster",
-  "team": "LGD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bd/LGD_Crisp_2026_Split_3.png",
-  "player": "Crisp",
-  "player_id": "Crisp",
-  "role": "Support",
-  "slug": "crisp",
-  "source": "roster",
-  "team": "LGD Gaming",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7d/NAVI_Maynter_2026_Split_3.png",
-  "player": "Maynter",
-  "player_id": "Maynter",
-  "role": "Top",
-  "slug": "maynter",
-  "source": "roster",
-  "team": "Natus Vincere",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f3/NAVI_Rhilech_2026_Split_3.png",
-  "player": "Rhilech",
-  "player_id": "Rhilech",
-  "role": "Jungle",
-  "slug": "rhilech",
-  "source": "roster",
-  "team": "Natus Vincere",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/58/NAVI_Poby_2026_Split_3.png",
-  "player": "Poby",
-  "player_id": "Poby",
-  "role": "Mid",
-  "slug": "poby",
-  "source": "roster",
-  "team": "Natus Vincere",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/60/NAVI_SamD_2026_Split_3.png",
-  "player": "SamD",
-  "player_id": "SamD",
-  "role": "Bot",
-  "slug": "samd",
-  "source": "roster",
-  "team": "Natus Vincere",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2a/NAVI_Parus_2026_Split_3.png",
-  "player": "Parus",
-  "player_id": "Parus",
-  "role": "Support",
-  "slug": "parus",
-  "source": "roster",
-  "team": "Natus Vincere",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": null,
-  "player": "Zynts",
-  "player_id": "zynts",
-  "role": "Top",
-  "slug": "zynts",
-  "source": "roster",
-  "team": "RED Canids",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d3/TSS_Aegis_2026_Split_1.png",
-  "player": "Aegis (Gabriel Lemos)",
-  "player_id": "Aegis",
-  "role": "Jungle",
-  "slug": "aegis",
-  "source": "roster",
-  "team": "RED Canids",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/59/RED_Fuuu_2026_Split_2.png",
-  "player": "Fuuu",
-  "player_id": "Fuuu",
-  "role": "Mid",
-  "slug": "fuuu",
-  "source": "roster",
-  "team": "RED Canids",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b4/RED_Morttheus_2026_Split_2.png",
-  "player": "Morttheus",
-  "player_id": "Morttheus",
-  "role": "Bot",
-  "slug": "morttheus",
-  "source": "roster",
-  "team": "RED Canids",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/19/RED_Manel_2026_Split_2.png",
-  "player": "Manel",
-  "player_id": "Manel",
-  "role": "Support",
-  "slug": "manel",
-  "source": "roster",
-  "team": "RED Canids",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8b/SR_Fudge_2026_Split_1.png",
-  "player": "Fudge",
-  "player_id": "Fudge",
-  "role": "Top",
-  "slug": "fudge",
-  "source": "roster",
-  "team": "Shopify Rebellion",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c8/SR_Contractz_2026_Split_1.png",
-  "player": "Contractz",
-  "player_id": "Contractz",
-  "role": "Jungle",
-  "slug": "contractz",
-  "source": "roster",
-  "team": "Shopify Rebellion",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fa/SR_Zinie_2026_Split_1.png",
-  "player": "Zinie",
-  "player_id": "Zinie",
-  "role": "Mid",
-  "slug": "zinie",
-  "source": "roster",
-  "team": "Shopify Rebellion",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/27/SR_Bvoy_2026_Split_1.png",
-  "player": "Bvoy",
-  "player_id": "Bvoy",
-  "role": "Bot",
-  "slug": "bvoy",
-  "source": "roster",
-  "team": "Shopify Rebellion",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/30/SR_Zeyzal_2024_Split_1.png",
-  "player": "Zeyzal",
-  "player_id": "Zeyzal",
-  "role": "Support",
-  "slug": "zeyzal",
-  "source": "roster",
-  "team": "Shopify Rebellion",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/34/VIT_Naak_Nako_2026_Split_3.png",
-  "player": "Naak Nako",
-  "player_id": "Naak Nako",
-  "role": "Top",
-  "slug": "naak-nako",
-  "source": "roster",
-  "team": "Team Vitality",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/06/VIT_Lyncas_2026_Split_3.png",
-  "player": "Lyncas",
-  "player_id": "Lyncas",
-  "role": "Jungle",
-  "slug": "lyncas",
-  "source": "roster",
-  "team": "Team Vitality",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e8/VIT_FIESTA_2026_Split_3.png",
-  "player": "FIESTA (An Hyeon-seo)",
-  "player_id": "FIESTA",
-  "role": "Mid",
-  "slug": "fiesta",
-  "source": "roster",
-  "team": "Team Vitality",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/VIT_Carzzy_2026_Split_3.png",
-  "player": "Carzzy",
-  "player_id": "Carzzy",
-  "role": "Bot",
-  "slug": "carzzy",
-  "source": "roster",
-  "team": "Team Vitality",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/79/VIT_Fleshy_2026_Split_3.png",
-  "player": "Fleshy",
-  "player_id": "Fleshy",
-  "role": "Support",
-  "slug": "fleshy",
-  "source": "roster",
-  "team": "Team Vitality",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0a/WE_Cube_2026_Split_1.png",
-  "player": "Cube (Dai Yi)",
-  "player_id": "Cube",
-  "role": "Top",
-  "slug": "cube",
-  "source": "roster",
-  "team": "Team WE",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f8/WE_Monki_2026_Split_1.png",
-  "player": "Monki",
-  "player_id": "Monki",
-  "role": "Jungle",
-  "slug": "monki",
-  "source": "roster",
-  "team": "Team WE",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/WE_Karis_2026_Split_1.png",
-  "player": "Karis",
-  "player_id": "Karis",
-  "role": "Mid",
-  "slug": "karis",
-  "source": "roster",
-  "team": "Team WE",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7b/WE_About_2026_Split_1.png",
-  "player": "About",
-  "player_id": "About",
-  "role": "Bot",
-  "slug": "about",
-  "source": "roster",
-  "team": "Team WE",
-  "tournament": "2026 Demacia Cup Global Invitational"
- },
- {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/04/WE_Erha_2026_Split_2.png",
-  "player": "Erha",
-  "player_id": "Erha",
-  "role": "Support",
-  "slug": "erha",
-  "source": "roster",
-  "team": "Team WE",
-  "tournament": "2026 Demacia Cup Global Invitational"
+  "team": "France (National Team)",
+  "tournament": "2026 Red Bull League of Its Own"
  },
  {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/05/SHFT_Rooster_2026_Split_3.png",
@@ -700,10 +150,20 @@
   "tournament": "2026 Red Bull League of Its Own"
  },
  {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/G2_BrokenBlade_2026_Split_1.png",
+  "player": "BrokenBlade",
+  "player_id": "BrokenBlade",
+  "role": "Top",
+  "slug": "brokenblade",
+  "source": "roster",
+  "team": "Movistar KOI",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f9/MKOI_Elyoya_2026_Split_2.png",
   "player": "Elyoya",
   "player_id": "Elyoya",
-  "role": "Top",
+  "role": "Jungle",
   "slug": "elyoya",
   "source": "roster",
   "team": "Movistar KOI",
@@ -713,8 +173,18 @@
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0f/MKOI_Jojopyun_2026_Split_2.png",
   "player": "Jojopyun",
   "player_id": "Jojopyun",
-  "role": "Jungle",
+  "role": "Mid",
   "slug": "jojopyun",
+  "source": "roster",
+  "team": "Movistar KOI",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/VIT_Carzzy_2026_Split_3.png",
+  "player": "Carzzy",
+  "player_id": "Carzzy",
+  "role": "Bot",
+  "slug": "carzzy",
   "source": "roster",
   "team": "Movistar KOI",
   "tournament": "2026 Red Bull League of Its Own"
@@ -723,10 +193,60 @@
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ed/MKOI_Alvaro_2026_Split_1.png",
   "player": "Alvaro (Álvaro Fernández)",
   "player_id": "Alvaro",
-  "role": "Mid",
+  "role": "Support",
   "slug": "alvaro",
   "source": "roster",
   "team": "Movistar KOI",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4b/MKOI_Myrwn_2026_Split_1.png",
+  "player": "Myrwn",
+  "player_id": "Myrwn",
+  "role": "Top",
+  "slug": "myrwn",
+  "source": "roster",
+  "team": "Spain (National Team)",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f9/MKOI_Elyoya_2026_Split_2.png",
+  "player": "Elyoya",
+  "player_id": "Elyoya",
+  "role": "Jungle",
+  "slug": "elyoya",
+  "source": "roster",
+  "team": "Spain (National Team)",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
+  "image": null,
+  "player": "Hydra (Raúl Moreno Valero)",
+  "player_id": "Hydra (Raúl Moreno Valero)",
+  "role": "Mid",
+  "slug": null,
+  "source": "roster",
+  "team": "Spain (National Team)",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0e/GX_Flakked_2026_Split_3.png",
+  "player": "Flakked",
+  "player_id": "Flakked",
+  "role": "Bot",
+  "slug": "flakked",
+  "source": "roster",
+  "team": "Spain (National Team)",
+  "tournament": "2026 Red Bull League of Its Own"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ed/MKOI_Alvaro_2026_Split_1.png",
+  "player": "Alvaro (Álvaro Fernández)",
+  "player_id": "Alvaro",
+  "role": "Support",
+  "slug": "alvaro",
+  "source": "roster",
+  "team": "Spain (National Team)",
   "tournament": "2026 Red Bull League of Its Own"
  },
  {
