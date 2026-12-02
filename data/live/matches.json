@@ -1378,7 +1378,7 @@
  },
  {
   "best_of": 1,
-  "datetime_utc": "2026-12-05 13:00:00",
+  "datetime_utc": "2026-12-05 13:30:00",
   "group": null,
   "is_tiebreaker": false,
   "match_id": "2026 Red Bull League of Its Own_Showmatches_1",
@@ -1405,7 +1405,7 @@
  },
  {
   "best_of": 1,
-  "datetime_utc": "2026-12-05 14:00:00",
+  "datetime_utc": "2026-12-05 14:30:00",
   "group": null,
   "is_tiebreaker": false,
   "match_id": "2026 Red Bull League of Its Own_Showmatches_2",
@@ -1414,17 +1414,17 @@
   "round": null,
   "tab": "Showmatches",
   "team1": {
-   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b4/G2_Esportslogo_profile.png",
-   "name": "G2 Esports",
-   "short": "G2",
-   "slug": "g2-esports"
-  },
-  "team1_score": null,
-  "team2": {
    "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bd/Movistar_KOIlogo_square.png",
    "name": "Movistar KOI",
    "short": "MKOI",
    "slug": "movistar-koi"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b4/G2_Esportslogo_profile.png",
+   "name": "G2 Esports",
+   "short": "G2",
+   "slug": "g2-esports"
   },
   "team2_score": null,
   "tournament": "2026 Red Bull League of Its Own",
@@ -1432,7 +1432,7 @@
  },
  {
   "best_of": 1,
-  "datetime_utc": "2026-12-05 15:00:00",
+  "datetime_utc": "2026-12-05 15:30:00",
   "group": null,
   "is_tiebreaker": false,
   "match_id": "2026 Red Bull League of Its Own_Showmatches_3",
@@ -1441,15 +1441,15 @@
   "round": null,
   "tab": "Showmatches",
   "team1": {
-   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/52/Spain_(National_Team)logo_square.png",
-   "name": "Spain (National Team)",
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/88/France_(National_Team)logo_square.png",
+   "name": "France (National Team)",
    "short": null,
    "slug": null
   },
   "team1_score": null,
   "team2": {
-   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/88/France_(National_Team)logo_square.png",
-   "name": "France (National Team)",
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/52/Spain_(National_Team)logo_square.png",
+   "name": "Spain (National Team)",
    "short": null,
    "slug": null
   },
@@ -1459,7 +1459,7 @@
  },
  {
   "best_of": 1,
-  "datetime_utc": "2026-12-05 16:00:00",
+  "datetime_utc": "2026-12-05 16:30:00",
   "group": null,
   "is_tiebreaker": false,
   "match_id": "2026 Red Bull League of Its Own_Showmatches_4",
@@ -1486,7 +1486,7 @@
  },
  {
   "best_of": 1,
-  "datetime_utc": "2026-12-05 17:00:00",
+  "datetime_utc": "2026-12-05 17:30:00",
   "group": null,
   "is_tiebreaker": false,
   "match_id": "2026 Red Bull League of Its Own_Showmatches_5",
@@ -1513,7 +1513,7 @@
  },
  {
   "best_of": 1,
-  "datetime_utc": "2026-12-05 18:00:00",
+  "datetime_utc": "2026-12-05 18:30:00",
   "group": null,
   "is_tiebreaker": false,
   "match_id": "2026 Red Bull League of Its Own_Showmatches_6",
