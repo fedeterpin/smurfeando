@@ -318,5 +318,205 @@
   "tournament": "2026 Season World Championship/Main Event",
   "win_games": 0,
   "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/61/Fnaticlogo_profile.png",
+   "name": "Fnatic",
+   "short": "FNC",
+   "slug": "fnatic"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b4/G2_Esportslogo_profile.png",
+   "name": "G2 Esports",
+   "short": "G2",
+   "slug": "g2-esports"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/93/GIANTXlogo_profile.png",
+   "name": "GIANTX",
+   "short": "GX",
+   "slug": "giantx"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f7/Karmine_Corplogo_profile.png",
+   "name": "Karmine Corp",
+   "short": "KC",
+   "slug": "karmine-corp"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bd/Movistar_KOIlogo_square.png",
+   "name": "Movistar KOI",
+   "short": "MKOI",
+   "slug": "movistar-koi"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ef/Natus_Vincerelogo_square.png",
+   "name": "Natus Vincere",
+   "short": "NAVI",
+   "slug": "natus-vincere"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2a/Shifterslogo_profile.png",
+   "name": "Shifters",
+   "short": "SHFT",
+   "slug": "shifters"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2f/SK_Gaminglogo_profile.png",
+   "name": "SK Gaming",
+   "short": "SK",
+   "slug": "sk-gaming"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bf/Team_Hereticslogo_square.png",
+   "name": "Team Heretics",
+   "short": "TH",
+   "slug": "team-heretics"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/86/Team_Vitalitylogo_square.png",
+   "name": "Team Vitality",
+   "short": "VIT",
+   "slug": "team-vitality"
+  },
+  "tie_series": 0,
+  "tournament": "LEC/2027 Season/Winter Season",
+  "win_games": 0,
+  "win_series": 0
  }
 ]

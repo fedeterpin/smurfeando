@@ -2,6 +2,21 @@
  {
   "games": 0,
   "is_playoffs": false,
+  "league": "LoL EMEA Championship",
+  "league_logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/1e/LEC_logo_small.png",
+  "league_short": "LEC",
+  "name": "LEC 2027 Winter",
+  "overview_page": "LEC/2027 Season/Winter Season",
+  "patches": [],
+  "region": "europe",
+  "region_label": "Europe",
+  "slug": "lec-2027-season-winter-season",
+  "split": "Winter",
+  "year": "2027"
+ },
+ {
+  "games": 0,
+  "is_playoffs": false,
   "league": "Red Bull League of Its Own",
   "league_logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c4/Red_Bull_League_of_Its_Own_Logo.png",
   "league_short": "Red Bull League of Its Own",
