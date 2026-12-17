@@ -1550,10 +1550,20 @@
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f1/SK_Jopa_2026_Split_3.png",
+  "player": "Jopa",
+  "player_id": "Jopa",
+  "role": "Mid",
+  "slug": "jopa",
+  "source": "roster",
+  "team": "Team Vitality",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8a/KC_Targamas_2025_Split_3.png",
   "player": "Targamas",
   "player_id": "Targamas",
-  "role": "Mid",
+  "role": "Bot",
   "slug": "targamas",
   "source": "roster",
   "team": "Team Vitality",
@@ -1563,16 +1573,6 @@
   "image": null,
   "player": "Wadi",
   "player_id": "Wadi",
-  "role": "Bot",
-  "slug": null,
-  "source": "roster",
-  "team": "Team Vitality",
-  "tournament": "LEC/2027 Season/Winter Season"
- },
- {
-  "image": null,
-  "player": "Reha",
-  "player_id": "Reha",
   "role": "Support",
   "slug": null,
   "source": "roster",
