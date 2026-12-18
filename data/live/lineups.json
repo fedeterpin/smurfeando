@@ -1480,6 +1480,56 @@
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c0/SLY_Kryze_2025_Split_2.png",
+  "player": "Kryze",
+  "player_id": "Kryze",
+  "role": "Top",
+  "slug": "kryze",
+  "source": "roster",
+  "team": "SK Gaming",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": null,
+  "player": "Zicssi",
+  "player_id": "Zicssi",
+  "role": "Jungle",
+  "slug": null,
+  "source": "roster",
+  "team": "SK Gaming",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3d/SK_SlowQ_2026_Split_3.png",
+  "player": "SlowQ",
+  "player_id": "SlowQ",
+  "role": "Mid",
+  "slug": "slowq",
+  "source": "roster",
+  "team": "SK Gaming",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c2/KCB_3XA_2025_Split_2.png",
+  "player": "3XA",
+  "player_id": "3XA",
+  "role": "Bot",
+  "slug": "3xa",
+  "source": "roster",
+  "team": "SK Gaming",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/94/FNC_Lospa_2026_Split_3.png",
+  "player": "Lospa",
+  "player_id": "Lospa",
+  "role": "Support",
+  "slug": "lospa",
+  "source": "roster",
+  "team": "SK Gaming",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7e/TH_Tracyn_2026_Split_2.png",
   "player": "Tracyn",
   "player_id": "Tracyn",
@@ -1540,10 +1590,20 @@
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/76/SHFT_Sheo_2026_Split_3.png",
+  "player": "Sheo",
+  "player_id": "Sheo",
+  "role": "Jungle",
+  "slug": "sheo",
+  "source": "roster",
+  "team": "Team Vitality",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ef/T1.EA_Guti_2026_Split_1.png",
   "player": "Guti (Moon Jeong-hwan)",
   "player_id": "Guti",
-  "role": "Jungle",
+  "role": "Mid",
   "slug": "guti",
   "source": "roster",
   "team": "Team Vitality",
@@ -1553,7 +1613,7 @@
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f1/SK_Jopa_2026_Split_3.png",
   "player": "Jopa",
   "player_id": "Jopa",
-  "role": "Mid",
+  "role": "Bot",
   "slug": "jopa",
   "source": "roster",
   "team": "Team Vitality",
@@ -1563,18 +1623,8 @@
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8a/KC_Targamas_2025_Split_3.png",
   "player": "Targamas",
   "player_id": "Targamas",
-  "role": "Bot",
-  "slug": "targamas",
-  "source": "roster",
-  "team": "Team Vitality",
-  "tournament": "LEC/2027 Season/Winter Season"
- },
- {
-  "image": null,
-  "player": "Wadi",
-  "player_id": "Wadi",
   "role": "Support",
-  "slug": null,
+  "slug": "targamas",
   "source": "roster",
   "team": "Team Vitality",
   "tournament": "LEC/2027 Season/Winter Season"
