@@ -1480,6 +1480,26 @@
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
+  "image": null,
+  "player": "Gaax",
+  "player_id": "Gaax",
+  "role": "Top",
+  "slug": null,
+  "source": "roster",
+  "team": "Natus Vincere",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": null,
+  "player": "Tython",
+  "player_id": "Tython",
+  "role": "Jungle",
+  "slug": null,
+  "source": "roster",
+  "team": "Natus Vincere",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c0/SLY_Kryze_2025_Split_2.png",
   "player": "Kryze",
   "player_id": "Kryze",
@@ -1550,31 +1570,31 @@
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d3/GX_Jackies_2026_Split_3.png",
+  "player": "Jackies",
+  "player_id": "Jackies",
+  "role": "Mid",
+  "slug": "jackies",
+  "source": "roster",
+  "team": "Team Heretics",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ee/GX_Jun_2026_Split_3.png",
+  "player": "Jun (Yoon Se-jun)",
+  "player_id": "Jun",
+  "role": "Bot",
+  "slug": "jun",
+  "source": "roster",
+  "team": "Team Heretics",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c8/XL_Nukeduck_2022_Split_2.png",
   "player": "Nukeduck",
   "player_id": "Nukeduck",
-  "role": "Mid",
-  "slug": "nukeduck",
-  "source": "roster",
-  "team": "Team Heretics",
-  "tournament": "LEC/2027 Season/Winter Season"
- },
- {
-  "image": null,
-  "player": "Lopon",
-  "player_id": "Lopon",
-  "role": "Bot",
-  "slug": null,
-  "source": "roster",
-  "team": "Team Heretics",
-  "tournament": "LEC/2027 Season/Winter Season"
- },
- {
-  "image": null,
-  "player": "Kamikaze",
-  "player_id": "Kamikaze",
   "role": "Support",
-  "slug": null,
+  "slug": "nukeduck",
   "source": "roster",
   "team": "Team Heretics",
   "tournament": "LEC/2027 Season/Winter Season"
