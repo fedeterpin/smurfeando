@@ -1550,6 +1550,36 @@
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/43/TH_Daglas_2026_Split_2.png",
+  "player": "Daglas",
+  "player_id": "Daglas",
+  "role": "Top",
+  "slug": "daglas",
+  "source": "roster",
+  "team": "Shifters",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/73/KCB_Kamiloo_2026_Split_1.png",
+  "player": "Kamiloo",
+  "player_id": "Kamiloo",
+  "role": "Jungle",
+  "slug": "kamiloo",
+  "source": "roster",
+  "team": "Shifters",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/79/VIT_Fleshy_2026_Split_3.png",
+  "player": "Fleshy",
+  "player_id": "Fleshy",
+  "role": "Mid",
+  "slug": "fleshy",
+  "source": "roster",
+  "team": "Shifters",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7e/TH_Tracyn_2026_Split_2.png",
   "player": "Tracyn",
   "player_id": "Tracyn",
@@ -1580,21 +1610,21 @@
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ee/GX_Jun_2026_Split_3.png",
-  "player": "Jun (Yoon Se-jun)",
-  "player_id": "Jun",
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a6/BRO_Hype_2025_Split_1.png",
+  "player": "Hype (Byeon Jeong-hyeon)",
+  "player_id": "Hype",
   "role": "Bot",
-  "slug": "jun",
+  "slug": "hype",
   "source": "roster",
   "team": "Team Heretics",
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
-  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c8/XL_Nukeduck_2022_Split_2.png",
-  "player": "Nukeduck",
-  "player_id": "Nukeduck",
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ee/GX_Jun_2026_Split_3.png",
+  "player": "Jun (Yoon Se-jun)",
+  "player_id": "Jun",
   "role": "Support",
-  "slug": "nukeduck",
+  "slug": "jun",
   "source": "roster",
   "team": "Team Heretics",
   "tournament": "LEC/2027 Season/Winter Season"
