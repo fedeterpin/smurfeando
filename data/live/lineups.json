@@ -930,6 +930,116 @@
   "tournament": "2026 Season World Championship/Main Event"
  },
  {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/18/INF_cody_2021_Split_2.png",
+  "player": "Cody",
+  "player_id": "cody",
+  "role": "Top",
+  "slug": "cody",
+  "source": "roster",
+  "team": "Fluxo W7M",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a5/FUR_Guigo_2026_Split_2.png",
+  "player": "Guigo",
+  "player_id": "Guigo",
+  "role": "Top",
+  "slug": "guigo",
+  "source": "roster",
+  "team": "Keyd Stars",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/29/VKS_Disamis_2026_Split_1.png",
+  "player": "Disamis",
+  "player_id": "Disamis",
+  "role": "Jungle",
+  "slug": "disamis",
+  "source": "roster",
+  "team": "Keyd Stars",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/59/RED_Fuuu_2026_Split_2.png",
+  "player": "Fuuu",
+  "player_id": "Fuuu",
+  "role": "Mid",
+  "slug": "fuuu",
+  "source": "roster",
+  "team": "Keyd Stars",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b4/RED_Morttheus_2026_Split_2.png",
+  "player": "Morttheus",
+  "player_id": "Morttheus",
+  "role": "Bot",
+  "slug": "morttheus",
+  "source": "roster",
+  "team": "Keyd Stars",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2f/FX_Momochi_2026_Split_2.png",
+  "player": "Momochi",
+  "player_id": "Momochi",
+  "role": "Support",
+  "slug": "momochi",
+  "source": "roster",
+  "team": "Keyd Stars",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3e/PAIN_Boal_2026_Split_2.png",
+  "player": "Boal",
+  "player_id": "Boal",
+  "role": "Top",
+  "slug": "boal",
+  "source": "roster",
+  "team": "paiN Gaming",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4a/RED_STEPZ_2026_Split_2.png",
+  "player": "STEPZ (Eloy Rodríguez)",
+  "player_id": "STEPZ",
+  "role": "Jungle",
+  "slug": "stepz",
+  "source": "roster",
+  "team": "paiN Gaming",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": null,
+  "player": "Namiru",
+  "player_id": "Namiru",
+  "role": "Mid",
+  "slug": null,
+  "source": "roster",
+  "team": "paiN Gaming",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/00/LOUD_Rabelo_2026_Split_2.png",
+  "player": "Rabelo",
+  "player_id": "Rabelo",
+  "role": "Bot",
+  "slug": "rabelo",
+  "source": "roster",
+  "team": "paiN Gaming",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/38/SHFT_Trymbi_2026_Split_1.png",
+  "player": "Trymbi",
+  "player_id": "Trymbi",
+  "role": "Support",
+  "slug": "trymbi",
+  "source": "roster",
+  "team": "paiN Gaming",
+  "tournament": "CBLOL/2027 Season/Cup"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7f/DFM_Momo_2026_Split_2.png",
   "player": "Momo (Sora Tobita)",
   "player_id": "Momo",

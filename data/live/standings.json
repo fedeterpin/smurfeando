@@ -329,6 +329,166 @@
   "streak": 0,
   "streak_direction": null,
   "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/14/Fluxo_W7Mlogo_square.png",
+   "name": "Fluxo W7M",
+   "short": "FX",
+   "slug": "fluxo-w7m"
+  },
+  "tie_series": 0,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/FURIAlogo_profile.png",
+   "name": "FURIA",
+   "short": "FUR",
+   "slug": "furia"
+  },
+  "tie_series": 0,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/KaBuM%21_Ilha_das_Lendaslogo_profile.png",
+   "name": "KaBuM! Ilha das Lendas",
+   "short": "KBM",
+   "slug": "kabum-ilha-das-lendas"
+  },
+  "tie_series": 0,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0b/Vivo_Keyd_Starslogo_profile.png",
+   "name": "Keyd Stars",
+   "short": "VKS",
+   "slug": "vivo-keyd-stars"
+  },
+  "tie_series": 0,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/74/LOUDlogo_profile.png",
+   "name": "LOUD",
+   "short": "LOUD",
+   "slug": "loud"
+  },
+  "tie_series": 0,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/L%C3%98Slogo_square.png",
+   "name": "LØS",
+   "short": "LOS",
+   "slug": "l-s"
+  },
+  "tie_series": 0,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7c/PaiN_Gaminglogo_square.png",
+   "name": "paiN Gaming",
+   "short": "PAIN",
+   "slug": "pain-gaming"
+  },
+  "tie_series": 0,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/RED_Canidslogo_profile.png",
+   "name": "RED Canids",
+   "short": "RED",
+   "slug": "red-canids"
+  },
+  "tie_series": 0,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "win_games": 0,
+  "win_series": 0
+ },
+ {
+  "group": 1,
+  "loss_games": 0,
+  "loss_series": 0,
+  "place": 1,
+  "place_label": "1",
+  "points": 0,
+  "streak": 0,
+  "streak_direction": null,
+  "team": {
    "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/61/Fnaticlogo_profile.png",
    "name": "Fnatic",
    "short": "FNC",

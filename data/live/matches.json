@@ -1701,6 +1701,33 @@
   "winner": null
  },
  {
+  "best_of": 1,
+  "datetime_utc": "2027-01-23 16:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_1",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/L%C3%98Slogo_square.png",
+   "name": "LØS",
+   "short": "LOS",
+   "slug": "l-s"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/FURIAlogo_profile.png",
+   "name": "FURIA",
+   "short": "FUR",
+   "slug": "furia"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
   "best_of": 3,
   "datetime_utc": "2027-01-23 16:00:00",
   "group": null,
@@ -1728,6 +1755,60 @@
   "winner": null
  },
  {
+  "best_of": 1,
+  "datetime_utc": "2027-01-23 17:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_2",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/KaBuM%21_Ilha_das_Lendaslogo_profile.png",
+   "name": "KaBuM! Ilha das Lendas",
+   "short": "KBM",
+   "slug": "kabum-ilha-das-lendas"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7c/PaiN_Gaminglogo_square.png",
+   "name": "paiN Gaming",
+   "short": "PAIN",
+   "slug": "pain-gaming"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-23 18:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_3",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/14/Fluxo_W7Mlogo_square.png",
+   "name": "Fluxo W7M",
+   "short": "FX",
+   "slug": "fluxo-w7m"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0b/Vivo_Keyd_Starslogo_profile.png",
+   "name": "Keyd Stars",
+   "short": "VKS",
+   "slug": "vivo-keyd-stars"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
   "best_of": 3,
   "datetime_utc": "2027-01-23 18:15:00",
   "group": null,
@@ -1752,6 +1833,60 @@
   },
   "team2_score": null,
   "tournament": "LEC/2027 Season/Winter Season",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-23 19:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_4",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/74/LOUDlogo_profile.png",
+   "name": "LOUD",
+   "short": "LOUD",
+   "slug": "loud"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7c/PaiN_Gaminglogo_square.png",
+   "name": "paiN Gaming",
+   "short": "PAIN",
+   "slug": "pain-gaming"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-23 20:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_5",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/RED_Canidslogo_profile.png",
+   "name": "RED Canids",
+   "short": "RED",
+   "slug": "red-canids"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0b/Vivo_Keyd_Starslogo_profile.png",
+   "name": "Keyd Stars",
+   "short": "VKS",
+   "slug": "vivo-keyd-stars"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
   "winner": null
  },
  {
@@ -1809,6 +1944,60 @@
   "winner": null
  },
  {
+  "best_of": 1,
+  "datetime_utc": "2027-01-24 16:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_6",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/FURIAlogo_profile.png",
+   "name": "FURIA",
+   "short": "FUR",
+   "slug": "furia"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/74/LOUDlogo_profile.png",
+   "name": "LOUD",
+   "short": "LOUD",
+   "slug": "loud"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-24 17:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_7",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7c/PaiN_Gaminglogo_square.png",
+   "name": "paiN Gaming",
+   "short": "PAIN",
+   "slug": "pain-gaming"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/14/Fluxo_W7Mlogo_square.png",
+   "name": "Fluxo W7M",
+   "short": "FX",
+   "slug": "fluxo-w7m"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
   "best_of": 3,
   "datetime_utc": "2027-01-24 17:30:00",
   "group": null,
@@ -1833,6 +2022,87 @@
   },
   "team2_score": null,
   "tournament": "LEC/2027 Season/Winter Season",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-24 18:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_8",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/74/LOUDlogo_profile.png",
+   "name": "LOUD",
+   "short": "LOUD",
+   "slug": "loud"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/RED_Canidslogo_profile.png",
+   "name": "RED Canids",
+   "short": "RED",
+   "slug": "red-canids"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-24 19:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_9",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0b/Vivo_Keyd_Starslogo_profile.png",
+   "name": "Keyd Stars",
+   "short": "VKS",
+   "slug": "vivo-keyd-stars"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/L%C3%98Slogo_square.png",
+   "name": "LØS",
+   "short": "LOS",
+   "slug": "l-s"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-24 20:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 1_10",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 1",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/14/Fluxo_W7Mlogo_square.png",
+   "name": "Fluxo W7M",
+   "short": "FX",
+   "slug": "fluxo-w7m"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/KaBuM%21_Ilha_das_Lendaslogo_profile.png",
+   "name": "KaBuM! Ilha das Lendas",
+   "short": "KBM",
+   "slug": "kabum-ilha-das-lendas"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
   "winner": null
  },
  {
@@ -1998,6 +2268,33 @@
   "winner": null
  },
  {
+  "best_of": 1,
+  "datetime_utc": "2027-01-30 16:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_1",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7c/PaiN_Gaminglogo_square.png",
+   "name": "paiN Gaming",
+   "short": "PAIN",
+   "slug": "pain-gaming"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0b/Vivo_Keyd_Starslogo_profile.png",
+   "name": "Keyd Stars",
+   "short": "VKS",
+   "slug": "vivo-keyd-stars"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
   "best_of": 3,
   "datetime_utc": "2027-01-30 16:00:00",
   "group": null,
@@ -2025,6 +2322,60 @@
   "winner": null
  },
  {
+  "best_of": 1,
+  "datetime_utc": "2027-01-30 17:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_2",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/RED_Canidslogo_profile.png",
+   "name": "RED Canids",
+   "short": "RED",
+   "slug": "red-canids"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/FURIAlogo_profile.png",
+   "name": "FURIA",
+   "short": "FUR",
+   "slug": "furia"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-30 18:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_3",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/KaBuM%21_Ilha_das_Lendaslogo_profile.png",
+   "name": "KaBuM! Ilha das Lendas",
+   "short": "KBM",
+   "slug": "kabum-ilha-das-lendas"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/74/LOUDlogo_profile.png",
+   "name": "LOUD",
+   "short": "LOUD",
+   "slug": "loud"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
   "best_of": 3,
   "datetime_utc": "2027-01-30 18:15:00",
   "group": null,
@@ -2049,6 +2400,60 @@
   },
   "team2_score": null,
   "tournament": "LEC/2027 Season/Winter Season",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-30 19:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_4",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/L%C3%98Slogo_square.png",
+   "name": "LØS",
+   "short": "LOS",
+   "slug": "l-s"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/RED_Canidslogo_profile.png",
+   "name": "RED Canids",
+   "short": "RED",
+   "slug": "red-canids"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-30 20:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_5",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/FURIAlogo_profile.png",
+   "name": "FURIA",
+   "short": "FUR",
+   "slug": "furia"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/14/Fluxo_W7Mlogo_square.png",
+   "name": "Fluxo W7M",
+   "short": "FX",
+   "slug": "fluxo-w7m"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
   "winner": null
  },
  {
@@ -2106,6 +2511,60 @@
   "winner": null
  },
  {
+  "best_of": 1,
+  "datetime_utc": "2027-01-31 16:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_6",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/RED_Canidslogo_profile.png",
+   "name": "RED Canids",
+   "short": "RED",
+   "slug": "red-canids"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/KaBuM%21_Ilha_das_Lendaslogo_profile.png",
+   "name": "KaBuM! Ilha das Lendas",
+   "short": "KBM",
+   "slug": "kabum-ilha-das-lendas"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-31 17:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_7",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0b/Vivo_Keyd_Starslogo_profile.png",
+   "name": "Keyd Stars",
+   "short": "VKS",
+   "slug": "vivo-keyd-stars"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/FURIAlogo_profile.png",
+   "name": "FURIA",
+   "short": "FUR",
+   "slug": "furia"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
   "best_of": 3,
   "datetime_utc": "2027-01-31 17:30:00",
   "group": null,
@@ -2130,6 +2589,87 @@
   },
   "team2_score": null,
   "tournament": "LEC/2027 Season/Winter Season",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-31 18:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_8",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/KaBuM%21_Ilha_das_Lendaslogo_profile.png",
+   "name": "KaBuM! Ilha das Lendas",
+   "short": "KBM",
+   "slug": "kabum-ilha-das-lendas"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/L%C3%98Slogo_square.png",
+   "name": "LØS",
+   "short": "LOS",
+   "slug": "l-s"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-31 19:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_9",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/74/LOUDlogo_profile.png",
+   "name": "LOUD",
+   "short": "LOUD",
+   "slug": "loud"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/14/Fluxo_W7Mlogo_square.png",
+   "name": "Fluxo W7M",
+   "short": "FX",
+   "slug": "fluxo-w7m"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-01-31 20:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 2_10",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 2",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/L%C3%98Slogo_square.png",
+   "name": "LØS",
+   "short": "LOS",
+   "slug": "l-s"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7c/PaiN_Gaminglogo_square.png",
+   "name": "paiN Gaming",
+   "short": "PAIN",
+   "slug": "pain-gaming"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
   "winner": null
  },
  {
@@ -2295,6 +2835,33 @@
   "winner": null
  },
  {
+  "best_of": 1,
+  "datetime_utc": "2027-02-06 16:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 3_1",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 3",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0b/Vivo_Keyd_Starslogo_profile.png",
+   "name": "Keyd Stars",
+   "short": "VKS",
+   "slug": "vivo-keyd-stars"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/74/LOUDlogo_profile.png",
+   "name": "LOUD",
+   "short": "LOUD",
+   "slug": "loud"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
   "best_of": 3,
   "datetime_utc": "2027-02-06 16:00:00",
   "group": null,
@@ -2322,6 +2889,60 @@
   "winner": null
  },
  {
+  "best_of": 1,
+  "datetime_utc": "2027-02-06 17:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 3_2",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 3",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/14/Fluxo_W7Mlogo_square.png",
+   "name": "Fluxo W7M",
+   "short": "FX",
+   "slug": "fluxo-w7m"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/L%C3%98Slogo_square.png",
+   "name": "LØS",
+   "short": "LOS",
+   "slug": "l-s"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-02-06 18:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 3_3",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 3",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7c/PaiN_Gaminglogo_square.png",
+   "name": "paiN Gaming",
+   "short": "PAIN",
+   "slug": "pain-gaming"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/RED_Canidslogo_profile.png",
+   "name": "RED Canids",
+   "short": "RED",
+   "slug": "red-canids"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
   "best_of": 3,
   "datetime_utc": "2027-02-06 18:15:00",
   "group": null,
@@ -2346,6 +2967,33 @@
   },
   "team2_score": null,
   "tournament": "LEC/2027 Season/Winter Season",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-02-06 19:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 3_4",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 3",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/FURIAlogo_profile.png",
+   "name": "FURIA",
+   "short": "FUR",
+   "slug": "furia"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/KaBuM%21_Ilha_das_Lendaslogo_profile.png",
+   "name": "KaBuM! Ilha das Lendas",
+   "short": "KBM",
+   "slug": "kabum-ilha-das-lendas"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
   "winner": null
  },
  {
@@ -2403,6 +3051,60 @@
   "winner": null
  },
  {
+  "best_of": 1,
+  "datetime_utc": "2027-02-07 16:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 3_5",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 3",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/RED_Canidslogo_profile.png",
+   "name": "RED Canids",
+   "short": "RED",
+   "slug": "red-canids"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/14/Fluxo_W7Mlogo_square.png",
+   "name": "Fluxo W7M",
+   "short": "FX",
+   "slug": "fluxo-w7m"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-02-07 17:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 3_6",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 3",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/74/LOUDlogo_profile.png",
+   "name": "LOUD",
+   "short": "LOUD",
+   "slug": "loud"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/L%C3%98Slogo_square.png",
+   "name": "LØS",
+   "short": "LOS",
+   "slug": "l-s"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
   "best_of": 3,
   "datetime_utc": "2027-02-07 17:30:00",
   "group": null,
@@ -2427,6 +3129,60 @@
   },
   "team2_score": null,
   "tournament": "LEC/2027 Season/Winter Season",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-02-07 18:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 3_7",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 3",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7c/PaiN_Gaminglogo_square.png",
+   "name": "paiN Gaming",
+   "short": "PAIN",
+   "slug": "pain-gaming"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/FURIAlogo_profile.png",
+   "name": "FURIA",
+   "short": "FUR",
+   "slug": "furia"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 1,
+  "datetime_utc": "2027-02-07 19:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Week 3_8",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Week 3",
+  "team1": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/KaBuM%21_Ilha_das_Lendaslogo_profile.png",
+   "name": "KaBuM! Ilha das Lendas",
+   "short": "KBM",
+   "slug": "kabum-ilha-das-lendas"
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0b/Vivo_Keyd_Starslogo_profile.png",
+   "name": "Keyd Stars",
+   "short": "VKS",
+   "slug": "vivo-keyd-stars"
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
   "winner": null
  },
  {
@@ -2481,6 +3237,87 @@
   },
   "team2_score": null,
   "tournament": "LEC/2027 Season/Winter Season",
+  "winner": null
+ },
+ {
+  "best_of": 3,
+  "datetime_utc": "2027-02-13 16:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Play-In Round 1_1",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Play-In Round 1",
+  "team1": {
+   "logo": null,
+   "name": "TBD",
+   "short": null,
+   "slug": null
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": null,
+   "name": "TBD",
+   "short": null,
+   "slug": null
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 3,
+  "datetime_utc": "2027-02-13 19:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Play-In Round 1_2",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Play-In Round 1",
+  "team1": {
+   "logo": null,
+   "name": "TBD",
+   "short": null,
+   "slug": null
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": null,
+   "name": "TBD",
+   "short": null,
+   "slug": null
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
+  "winner": null
+ },
+ {
+  "best_of": 5,
+  "datetime_utc": "2027-02-14 16:00:00",
+  "group": null,
+  "is_tiebreaker": false,
+  "match_id": "CBLOL/2027 Season/Cup_Play-In Last Chance_1",
+  "patch": null,
+  "phase": null,
+  "round": null,
+  "tab": "Play-In Last Chance",
+  "team1": {
+   "logo": null,
+   "name": "TBD",
+   "short": null,
+   "slug": null
+  },
+  "team1_score": null,
+  "team2": {
+   "logo": null,
+   "name": "TBD",
+   "short": null,
+   "slug": null
+  },
+  "team2_score": null,
+  "tournament": "CBLOL/2027 Season/Cup",
   "winner": null
  },
  {
