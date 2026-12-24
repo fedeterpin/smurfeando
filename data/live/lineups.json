@@ -1550,10 +1550,20 @@
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/47/NAVI_Adam_2025_Split_3.png",
+  "player": "Adam (Adam Maanane)",
+  "player_id": "Adam",
+  "role": "Top",
+  "slug": "adam",
+  "source": "roster",
+  "team": "Shifters",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/43/TH_Daglas_2026_Split_2.png",
   "player": "Daglas",
   "player_id": "Daglas",
-  "role": "Top",
+  "role": "Jungle",
   "slug": "daglas",
   "source": "roster",
   "team": "Shifters",
@@ -1563,8 +1573,18 @@
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/73/KCB_Kamiloo_2026_Split_1.png",
   "player": "Kamiloo",
   "player_id": "Kamiloo",
-  "role": "Jungle",
+  "role": "Mid",
   "slug": "kamiloo",
+  "source": "roster",
+  "team": "Shifters",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/60/NAVI_SamD_2026_Split_3.png",
+  "player": "SamD",
+  "player_id": "SamD",
+  "role": "Bot",
+  "slug": "samd",
   "source": "roster",
   "team": "Shifters",
   "tournament": "LEC/2027 Season/Winter Season"
@@ -1573,7 +1593,7 @@
   "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/79/VIT_Fleshy_2026_Split_3.png",
   "player": "Fleshy",
   "player_id": "Fleshy",
-  "role": "Mid",
+  "role": "Support",
   "slug": "fleshy",
   "source": "roster",
   "team": "Shifters",
