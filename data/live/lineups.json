@@ -1590,21 +1590,51 @@
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
-  "image": null,
-  "player": "Gaax",
-  "player_id": "Gaax",
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/47/LOS_Zest_2026_Split_2.png",
+  "player": "Zest (Kim Dong-min)",
+  "player_id": "Zest",
   "role": "Top",
-  "slug": null,
+  "slug": "zest-2",
   "source": "roster",
   "team": "Natus Vincere",
   "tournament": "LEC/2027 Season/Winter Season"
  },
  {
-  "image": null,
-  "player": "Tython",
-  "player_id": "Tython",
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f3/NAVI_Rhilech_2026_Split_3.png",
+  "player": "Rhilech",
+  "player_id": "Rhilech",
   "role": "Jungle",
-  "slug": null,
+  "slug": "rhilech",
+  "source": "roster",
+  "team": "Natus Vincere",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/WE_Karis_2026_Split_1.png",
+  "player": "Karis",
+  "player_id": "Karis",
+  "role": "Mid",
+  "slug": "karis",
+  "source": "roster",
+  "team": "Natus Vincere",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/aa/MKOI_Supa_2026_Split_2.png",
+  "player": "Supa",
+  "player_id": "Supa",
+  "role": "Bot",
+  "slug": "supa",
+  "source": "roster",
+  "team": "Natus Vincere",
+  "tournament": "LEC/2027 Season/Winter Season"
+ },
+ {
+  "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2a/NAVI_Parus_2026_Split_3.png",
+  "player": "Parus",
+  "player_id": "Parus",
+  "role": "Support",
+  "slug": "parus",
   "source": "roster",
   "team": "Natus Vincere",
   "tournament": "LEC/2027 Season/Winter Season"
