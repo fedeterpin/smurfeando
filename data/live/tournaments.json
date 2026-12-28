@@ -60,22 +60,5 @@
   "slug": "2026-season-world-championship-main-event",
   "split": "",
   "year": "2026"
- },
- {
-  "games": 18,
-  "is_playoffs": false,
-  "league": "League of Legends Championship Pacific",
-  "league_logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c2/LCP_Logo.png",
-  "league_short": "LCP",
-  "name": "LCP 2027 Promotion",
-  "overview_page": "LCP/2027 Season/Promotion",
-  "patches": [
-   "26.22"
-  ],
-  "region": "pacific",
-  "region_label": "Pacific",
-  "slug": "lcp-2027-season-promotion",
-  "split": "",
-  "year": "2027"
  }
 ]
